@@ -1,0 +1,38 @@
+# Core scientific stack
+numpy==1.26.4
+scipy==1.11.4
+pandas==2.0.3
+matplotlib==3.7.2
+seaborn==0.12.2
+scikit-learn==1.4.2
+
+# PyTorch stack (CUDA 12.1 compatible)
+torch==2.0.1
+torchaudio==2.0.2
+torchvision==0.15.2
+
+# Signal processing
+wfdb==4.1.2
+
+# Imbalanced data handling
+imbalanced-learn==0.11.0
+
+# Explainable AI
+shap==0.42.1
+lime==0.2.0.1
+
+# Report generation
+weasyprint==60.0
+pdfkit==1.0.0
+jinja2==3.1.2
+werkzeug==2.3.7
+plotly==5.15.0
+dash==2.14.1
+reportlab==4.0.4
+
+# API backend
+fastapi==0.103.0
+uvicorn==0.23.2
+python-multipart==0.0.6
+pydantic==2.3.0
+aiofiles==23.2.1   # ✅ fixed (0.23.2 never existed)

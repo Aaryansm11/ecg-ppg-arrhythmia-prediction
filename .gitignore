@@ -1,0 +1,53 @@
+# Large model and data files
+*.pth
+*.pkl
+*.h5
+*.hdf5
+*.npz
+*.npy
+
+# Data directories
+data/
+project_root/data/
+models/
+project_root/models/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Backup files
+backup_*/
+*.backup
+
+# Results and outputs
+results/
+outputs/
+logs/
+*.log
